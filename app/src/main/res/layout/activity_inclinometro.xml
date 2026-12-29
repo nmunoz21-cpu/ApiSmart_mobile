@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainInclinometro"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F3ED"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ENCABEZADO -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#24382B"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ApiSmart"
+                android:textColor="#FFFFFF"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Inclinómetro apícola"
+                android:textColor="#D5E4D7"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:background="#EBC35A" />
+
+        <!-- CONTENIDO -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Colmena COL001"
+                android:textColor="#24382B"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Coloca el teléfono con la pantalla hacia arriba y su extremo superior apuntando hacia la entrada de la colmena. Mantén el teléfono inmóvil."
+                android:textColor="#686E65"
+                android:textSize="15sp" />
+
+            <!-- ESTADO DEL SENSOR -->
+
+            <TextView
+                android:id="@+id/txtEstadoInclinacion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Esperando medición..."
+                android:textColor="#686E65"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- TARJETA LONGITUDINAL -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Inclinación longitudinal"
+                    android:textColor="#414B42"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/txtLongitudinal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="--°"
+                    android:textColor="#24382B"
+                    android:textSize="42sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtDireccionLongitudinal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Sin medición"
+                    android:textColor="#686E65"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <!-- TARJETA LATERAL -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Inclinación lateral"
+                    android:textColor="#414B42"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/txtLateral"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="--°"
+                    android:textColor="#24759B"
+                    android:textSize="42sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtDireccionLateral"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Sin medición"
+                    android:textColor="#686E65"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <!-- BOTON GUARDAR INCLINACION -->
+
+            <Button
+                android:id="@+id/btnGuardarInclinacion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#2E7D32"
+                android:text="Guardar inclinación"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:enabled="false" />
+
+            <!-- ESTADO DEL ALMACENAMIENTO -->
+
+            <TextView
+                android:id="@+id/txtEstadoGuardado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text=""
+                android:textColor="#686E65"
+                android:textSize="14sp" />
+
+            <!-- BOTON VOLVER -->
+
+            <Button
+                android:id="@+id/btnVolver"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="#24382B"
+                android:text="Volver al monitoreo"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
