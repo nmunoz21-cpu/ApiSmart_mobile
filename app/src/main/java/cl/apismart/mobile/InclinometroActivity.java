@@ -16,7 +16,7 @@ import cl.apismart.mobile.vista.VistaInclinacion;
 public class InclinometroActivity extends AppCompatActivity {
 
     private static final String URL_SERVIDOR =
-            "http://192.168.1.4:5000";
+            "https://apismart-54-204-253-58.sslip.io";
 
     private static final String COLMENA_ID = "COL001";
 
